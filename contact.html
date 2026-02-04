@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us | Hassan Restaurant</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header-container">
+    <h1 class="logo">Hassan Restaurant</h1>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="vision.html">Vision & Mission</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </div>
+  </header>
+<!-- Page Title -->
+<h2 class="page-title">Contact Us</h2>
+
+<!-- Contact Section -->
+<section class="section contact-section">
+  <p style="text-align:center;">
+    Have questions or want to make a reservation? Fill out the form below or reach us directly!
+  </p>
+
+  <form onsubmit="return validateContactForm()">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <small id="nameError" class="error"></small>
+
+    <input type="email" id="email" placeholder="Email" required>
+    <small id="emailError" class="error"></small>
+
+    <input type="text" id="subject" placeholder="Subject" required>
+    <small id="subjectError" class="error"></small>
+
+    <textarea id="message" placeholder="Your Message" rows="5" cols="57" style="border-radius: 8px;" required></textarea>
+    <small id="messageError" class="error"></small>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>Quick Links</h3>
+        <a href="index.html">>Home</a>
+        <a href="about.html">>About Us</a>
+        <a href="vision.html">>Vision & Mission</a>
+        <a href="contact.html">>Contact</a>
+        <a href="register.html">>Register</a>
+      </div>
+      <div class="footer-box">
+        <h3>Contact Us</h3>
+        <p>📍 Mogadishu, Somalia</p>
+        <p>📞 +252 61 0365621</p>
+        <p>📧 info@hassanrestaurant.com</p>
+      </div>
+      <div class="footer-box">
+        <h3>Opening Hours</h3>
+        <p>Saturday – Thursday: 8:00 AM – 10:00 PM</p>
+        <p>Friday: 2:00 PM – 11:00 PM</p>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2026 Hassan Restaurant. All Rights Reserved.</p>
+  </footer>
+
+<script src="savaScript.js"></script>
+</body>
+</html>
