@@ -18,10 +18,10 @@ img {
 
 /* ==================== HEADER ==================== */
 .header {
-  background-color: #000000; 
+  background-color: #000;
   color: white;
   padding: 20px 0;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.3); 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
 }
 
 .header-container {
@@ -29,31 +29,32 @@ img {
   max-width: 1200px;
   margin: 0 auto;
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
 }
 
 .logo {
   font-size: 28px;
   font-weight: bold;
-  color: white;
-  text-align: center;
-  flex: 1 1 100%;
+  color: #ffffff;
+  text-decoration: none;
 }
 
 .navbar {
-  flex: 1 1 100%;
-  text-align: center;
-  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
 }
 
 .navbar a {
   color: white;
-  margin: 0 15px;
+  text-decoration: none;
   font-size: 18px;
   font-weight: 500;
-  transition: color 0.3s, transform 0.2s;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
 }
 
 .navbar a:hover,
@@ -277,4 +278,5 @@ img {
     flex: 0 0 auto;
   }
 }
+
 
